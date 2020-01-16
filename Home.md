@@ -23,7 +23,7 @@ NodeCloud-web's frontend(client-side) is built with react-redux and the backend(
 
 ## Service Types
 
-- \*yet to be implemented
+> - \*yet to be implemented
 
 | Service Category        | Service          | AWS            | GCP                               | Azure                       | DigitalOcean* | AliCloud*
 | ----------------------- | ---------------- | -------------- | --------------------------------- | --------------------------- | ----------------------- | ----------------------- |
