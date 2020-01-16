@@ -11,6 +11,35 @@ There are multiple cloud service providers such as Amazon Web Services, Google C
 # Design
 
 It's a node.js API for OpenCloud. It's a unified API layer in node.js
+
+## Service Providers
+
+- AliCloud
+- Amazon Web Services (AWS)
+- Azure
+- DigitalOcean
+- Google Cloud Platform (GCP)
+
+## Service Types
+
+- \*yet to be implemented
+
+| Service Category        | Service          | AWS            | GCP                               | Azure                       | DigitalOcean | AliCloud
+| ----------------------- | ---------------- | -------------- | --------------------------------- | --------------------------- | ----------------------- | ----------------------- |
+| Compute                 | IaaS             | EC2            | Compute Engine                    | Virtual Machine             | Droplets | ECS | 
+|                         | Containers       | ECS            | -                                 | -                         | - | - |
+|                         | Kubernetes\*     | EKS            | Kubernetes Engine                 | AKS                         | DO Kubernetes* | - |
+| Storage                 | Object Storage   | S3             | Cloud Storage                     | Blob, Queue, Table, Files\* | Spaces* | Bucket (OSS) & Table Store* |
+|                         | Block Storage    | EBS            | Persistent Disks                  | - | Volumes | - |
+| Networking              | Load Balancer    | ELB            | GC Load Balancing\*               | Virtual Networks | DO Load Balancers | SLB |
+|                         | Peering          | Direct Connect | Direct Peering*, Carrier Peering* | Azure API   | - | - |
+|                         | DNS              | Route53        | Google DNS                        | Azure DNS\* | DO DNS* | Alibaba DNS |
+| Databases               | RDBMS            | RDS            | Cloud SQL\*                       | Azure Database              | Managed Postgres* | Apsara RDS |
+|                         | NoSQL: key-value | DynamoDB       | Cloud Datastore                   | - | - | Apsara for MongoDB |
+|                         | NoSQL: indexed   | -              | Cloud Datastore                   | - | - | - |
+| Security/ Authorization | IAM              | AWS IAM        | -                                 | -                           | - | - |
+| Utilities               | Apps management  | -              | -                                 | WebApps                     | - | - |
+
 You can find the NodeCloud repository and more information on nodecloud by clicking [here.](https://github.com/cloudlibz/nodecloud)
 
 # What is NodeCloud-Web
