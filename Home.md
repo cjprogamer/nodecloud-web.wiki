@@ -2,7 +2,8 @@
 
 # Introduction
 
-Let's understand what is NodeCloud and what exactly it does. NodeCloud is a standard library to get single API on the open cloud with multiple providers. Making open cloud easily accessible and managed.  
+Let's understand what is NodeCloud and what exactly it does. NodeCloud is a standard library to get single API on the open cloud with multiple providers. Making open cloud easily accessible and managed. 
+**nodecloud-web provides an interactive front-end for nodecloud. Making it more user-friendly and more easy to use.** 
 
 # Purpose 
 
@@ -10,21 +11,21 @@ There are multiple cloud service providers such as Amazon Web Services, Google C
 
 # Design
 
-It's a node.js API for OpenCloud. It's a unified API layer in node.js
+NodeCloud-web's frontend(client-side) is built with react-redux and the backend(server-side) uses node js-express.
 
 ## Service Providers
 
-- AliCloud
+- AliCloud (yet to be implemented)
 - Amazon Web Services (AWS)
 - Azure
-- DigitalOcean
+- DigitalOcean (yet to be implemented)
 - Google Cloud Platform (GCP)
 
 ## Service Types
 
 - \*yet to be implemented
 
-| Service Category        | Service          | AWS            | GCP                               | Azure                       | DigitalOcean | AliCloud
+| Service Category        | Service          | AWS            | GCP                               | Azure                       | DigitalOcean* | AliCloud*
 | ----------------------- | ---------------- | -------------- | --------------------------------- | --------------------------- | ----------------------- | ----------------------- |
 | Compute                 | IaaS             | EC2            | Compute Engine                    | Virtual Machine             | Droplets | ECS | 
 |                         | Containers       | ECS            | -                                 | -                         | - | - |
@@ -41,10 +42,6 @@ It's a node.js API for OpenCloud. It's a unified API layer in node.js
 | Utilities               | Apps management  | -              | -                                 | WebApps                     | - | - |
 
 You can find the NodeCloud repository and more information on nodecloud by clicking [here.](https://github.com/cloudlibz/nodecloud)
-
-# What is NodeCloud-Web
-nodecloud-web provides an interactive front-end for nodecloud. Making it more user-friendly and more easy to use.
-
 
 ![Screenshots GIF](https://github.com/cloudlibz/nodecloud-web/blob/master/screenshots/screenrecord.gif)
 
